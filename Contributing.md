@@ -5,6 +5,6 @@
     * @return
 * Style
     * Linux kernel code style
-    * CamelCase function names
+    * camelCase function names
 * Test should pass for ALL mock boards
 * make generates NO errors or warnings
