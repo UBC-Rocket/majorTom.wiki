@@ -8,3 +8,4 @@
     * camelCase function names
 * Test should pass for ALL mock boards
 * make generates NO errors or warnings
+* Functions return t_status
